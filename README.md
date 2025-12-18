@@ -53,3 +53,23 @@ The following components are implemented **from scratch**:
 ---
 
 ## 📁 Project Structure
+
+
+---
+
+## 🔧 Tech Stack
+
+- **Python**
+- **PyTorch** (no `nn.Transformer`)
+- **NumPy**
+- **Matplotlib / Seaborn** (optional: attention visualization)
+
+---
+
+## 📦 Installation
+
+### 1️⃣ Create virtual environment
+```bash
+python -m venv venv
+source venv/bin/activate   # macOS / Linux
+
