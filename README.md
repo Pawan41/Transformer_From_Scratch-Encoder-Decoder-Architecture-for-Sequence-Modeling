@@ -72,4 +72,20 @@ The following components are implemented **from scratch**:
 ```bash
 python -m venv venv
 source venv/bin/activate   # macOS / Linux
+```
+
+### 2️⃣ Install dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 🏋️ Training the Model
+```bash
+python train.py
+```
+
+### 🔍 Running Inference
+```bash
+python inference.py
+```
 
